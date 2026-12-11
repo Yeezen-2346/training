@@ -1,0 +1,16 @@
+[INFO] [1796991602.854493821] [patrol_node]: 配置文件: config/waypoints_normal.yaml
+[INFO] [1796991602.855028220] [patrol_node]: 巡逻顺序: A -> B -> C
+[INFO] [1796991602.855418390] [patrol_node]: 等待 NavigateToPose Action Server...
+[INFO] [1796991602.855840015] [patrol_node]: ========== 任务 1/3 ==========
+[INFO] [1796991602.856130964] [patrol_node]: [发送目标] A: x=1.101, y=1.949
+[INFO] [1796991603.860018738] [patrol_node]: [执行中] A: 目标已接受，等待导航结果
+[INFO] [1796991622.819634342] [patrol_node]: [成功/SUCCEEDED] 已到达 A
+[INFO] [1796991622.820135723] [patrol_node]: ========== 任务 2/3 ==========
+[INFO] [1796991622.820728674] [patrol_node]: [发送目标] B: x=-1.815, y=0.109
+[INFO] [1796991622.822173483] [patrol_node]: [执行中] B: 目标已接受，等待导航结果
+[INFO] [1796991645.833240563] [patrol_node]: [成功/SUCCEEDED] 已到达 B
+[INFO] [1796991645.834013801] [patrol_node]: ========== 任务 3/3 ==========
+[INFO] [1796991645.834888239] [patrol_node]: [发送目标] C: x=-0.031, y=-1.736
+[INFO] [1796991645.837101598] [patrol_node]: [执行中] C: 目标已接受，等待导航结果
+[INFO] [1796991659.547419161] [patrol_node]: [成功/SUCCEEDED] 已到达 C
+[INFO] [1796991659.547891912] [patrol_node]: 全部巡逻成功: 3/3
